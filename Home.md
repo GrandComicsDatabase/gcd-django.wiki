@@ -18,10 +18,6 @@ This is an additional site that will sit on top of the GCD proper and allow user
 
 The UI needs a revamp.  The my.comics.org project is already planning to use [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we would like to do the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
 
-### Search with Haystack+Solr
-
-Both basic and especially advanced search need a total revamp.  We plan to use [Haystack](http://haystacksearch.org/) (probably the 2.0.0 alpha version) with the [Solr](http://lucene.apache.org/solr/) backend for this.
-
 ### Who's Who implementation and integration
 
 The GCD is the custodian of [Jerry Bails' Who's Who](http://bailsprojects.com/whoswho.aspx) with a mandate to integrate it with the current GCD and support updates to the Who's Who data.  A working committee set up by the GCD Board has produced a set of requirements for this work which will be linked to this wiki at some point.
