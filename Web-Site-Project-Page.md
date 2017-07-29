@@ -1,7 +1,7 @@
 GCD Web Site Project Master Page
 --------------------------------
 
-The GCD has recently moved to an entirely new server and code base! This page documents the ongoing work to implement more features and improve the new system, the initial deployment of which was somewhat rushed by the abrupt demise of our prior technical arrangement.
+This page documents the ongoing work to implement more features and improve the system.
 
 Our top priorities are:
 
