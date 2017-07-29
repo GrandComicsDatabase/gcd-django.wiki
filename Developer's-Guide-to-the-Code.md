@@ -7,6 +7,18 @@ This page serves as an introduction to and tour of the GCD code base. It attempt
 
 Our code is hosted at github as [gcd-django](https://github.com/GrandComicsDatabase/gcd-django). The *master* branch is the currently deployed site. The *beta* branch, containing new features which haven't been extensively tested, is usually deployed on beta, if it's deployed at all. You can read more in our [guidelines for git branches and clones](Branch_Usage "wikilink").
 
+Django
+------
+
+If you do not know about django, please read at least the [overview](https://www.djangoproject.com/) for it. This should give you an idea about models, views and templates. With that one can understand the workflow of how a specific web-server URL request goes through the system and how the data can be accessed.
+
+We have four different so-called apps for our website:
+
+-   **gcd** for display of our content, this is what a visitor will see
+-   **oi** for editing of our content, this is what an indexer will see
+-   **voting** for handling votes for the GCD
+-   **projects** for some database clean-up projects
+
 #### gcd-historical-archive
 
 We also keep a gcd-historical-archive at github. The top level of it reflects the speedy development and deployment, the following info is kept is historical information.
@@ -28,15 +40,3 @@ We also keep a gcd-historical-archive at github. The top level of it reflects th
 <dt> pydjango </dt>
 <dd>The "trunk" version of the currently deployed site. Usually deployed on beta, if it's deployed at all. The **pydjango** project was originally a proof-of-concept intended to show that a system written in Python using the Django framework was the right way to go (as opposed to a content management system such as Drupal, or a Microsoft-based solution such as ASP.NET). Of course, there was a crisis and the prototype ended up in production. It did get almost entirely rewritten between the initial proof of concept and the production version, but there's still more legacy weirdness than Henry would like to have in a "new" project. </dd>
 </dl>
-
-Django
-------
-
-If you do not know about django, please read at least the [overview](https://www.djangoproject.com/) for it. This should give you an idea about models, views and templates. With that one can understand the workflow of how a specific web-server URL request goes through the system and how the data can be accessed.
-
-We have four different so-called apps for our website:
-
--   **gcd** for display of our content, this is what a visitor will see
--   **oi** for editing of our content, this is what an indexer will see
--   **voting** for handling votes for the GCD
--   **projects** for some database clean-up projects
