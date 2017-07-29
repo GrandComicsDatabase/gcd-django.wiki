@@ -6,6 +6,7 @@ Planning, discussion and review of technical work for the Grand Comics Database 
 + [[Technical Volunteer Requirements|Technical Volunteer Requirements]] (learn what's involved in doing tech work for the GCD!)  
 + [[Web Site Project Page|Web Site Project Page]] 
 + [[Developer's-Guide-to-the-Code]]
++ [GCD Vagrant-based development environment](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install)
 
 ## Large Project List
 
