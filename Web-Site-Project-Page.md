@@ -5,10 +5,10 @@ This page documents the ongoing work to implement more features and improve the 
 
 Our top priorities are:
 
--   Improving our ability to credit and document contributions
--   Improving the structure of our data for better display and search
 -   Improving our user interface (\*we need a web designer for this\*)
 -   Improving our search capabilities
+-   Improving the structure of our data for better display and search
+-   Extending the capabilities of the database 
 
 We welcome assistance from programmers and non-programmers alike (yes, we have tasks for non-technical people!).
 
