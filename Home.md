@@ -2,8 +2,9 @@
 
 Planning, discussion and review of technical work for the Grand Comics Database primarily takes place on the [gcd-tech](https://groups.google.com/forum/?fromgroups#!forum/gcd-tech) mailing list.
 
-[[Technical Volunteer Requirements|Technical Volunteer Requirements]] 
-(learn what's involved in doing tech work for the GCD!)
+## Technical Details
++ [[Technical Volunteer Requirements|Technical Volunteer Requirements]] (learn what's involved in doing tech work for the GCD!)  
++ [[Web Site Project Page|Web Site Project Page]] 
 
 ## Large Project List
 
