@@ -13,10 +13,10 @@ Local git Branches
 
 -   local/master
     You should almost never do anything here. You should rebase to avoid merge commits
--   local/devel
+-   local/beta
     You can do simple stuff here, although you should rebase or pull --rebase to avoid merge commits. However, it's better to use...
 -   local/`<personal project>`
-    Never pushed to the server, but you can post code reviews diffing from local/devel which should be sync'd to GrandComicsDatabase/beta
+    Never pushed to the server, but you can post code reviews diffing from local/beta which should be sync'd to GrandComicsDatabase/beta
 -   local/`<group project>`
     Can do work here, and diff directly to GrandComicsDatabase/<group project>. As always, should rebase to avoid merge commits where feasible.
 
@@ -25,9 +25,9 @@ GitHub User Branches
 
 -   <github user>/master
     Should only ever be updated from GrandComicsDatabase/master, \*NEVER\* from a local clone of the user's repo, nor from a merge within the user's repo
--   <github user>/devel
-    Same deal as master- only updated from GrandComicsDatabase/devel
+-   <github user>/beta
+    Same deal as master- only updated from GrandComicsDatabase/beta
 -   <github user>/`<group project>`
     Again, same deal, only from GrandComicsDatabase/<group project>
 -   <github user>/`<user project>`
-    It's your project, in your repo, do what you want. Try not to tangle up merge commits too much. When you want to merge this back in, you should submit a pull request from it into one of GrandComicsDatabase/*<group project>* or GrandComicsDatabase/devel. Once it's pulled over there, you can then update your <github user>/whatever from the GrandComicsDatabase/whatever version. Never merge over within your own repo, unless it's from one user project to another. Again, you can do whatever with those.
+    It's your project, in your repo, do what you want. Try not to tangle up merge commits too much. When you want to merge this back in, you should submit a pull request from it into one of GrandComicsDatabase/*<group project>* or GrandComicsDatabase/beta. Once it's pulled over there, you can then update your <github user>/whatever from the GrandComicsDatabase/whatever version. Never merge over within your own repo, unless it's from one user project to another. Again, you can do whatever with those.
