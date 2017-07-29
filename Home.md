@@ -16,13 +16,9 @@ These are the really big things we'd like to work on in the next few years.  Som
 
 This will use [Django Rest Framework 2.x](http://django-rest-framework.org/) and start out with a basic read-only API for accessing the same public data that is provided in the SQL dumps.
 
-### `my.comics.org`
+### UI Revamp
 
-This is an additional site that will sit on top of the GCD proper and allow users to store information about their own collections.
-
-### UI Revamp with Bootstrap
-
-The UI needs a revamp.  The my.comics.org project is already planning to use [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we would like to do the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
+The UI needs a revamp.  The my.comics.org project is already using [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we are investigating to do the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
 
 ### Who's Who implementation and integration
 
