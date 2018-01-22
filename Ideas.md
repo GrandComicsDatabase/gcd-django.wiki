@@ -6,7 +6,7 @@ We are currently using elasticsearch and mysql-database searches. General text s
 
 ### Improving and Extending the Database Structure
 
-Due to our long history and our start as a database more than we have data not always stored as it should be under modern practices. E.g. we recently added creator records to our data, which we need to connect and use when entering credits.
+Due to our long history and our start as a database more than we have data not always stored as it should be under modern practices. E.g. we recently added creator records to our data, which we need to connect and use when entering credits. We have an experimental branch with ideas and concepts to improve our data representation and code structure. This needs to be evaluated and connected with the view-part of our codebase.
 
 ### REST API 
 
