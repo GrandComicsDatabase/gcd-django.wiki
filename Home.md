@@ -19,7 +19,3 @@ This will use [Django Rest Framework 2.x](http://django-rest-framework.org/) and
 ### UI Revamp
 
 The UI needs a revamp.  The my.comics.org project is already using [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we are investigating to do the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
-
-### Who's Who implementation and integration
-
-The GCD is the custodian of [Jerry Bails' Who's Who](http://bailsprojects.com/whoswho.aspx) with a mandate to integrate it with the current GCD and support updates to the Who's Who data.  A working committee set up by the GCD Board has produced a set of requirements for this work which will be linked to this wiki at some point.
