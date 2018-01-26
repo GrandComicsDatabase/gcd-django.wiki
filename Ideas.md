@@ -31,3 +31,11 @@ The features and design of this module are under discussion by the [Comics Bibli
 We would like to build a newspaper comic strip database.
 
 Any and all strips and cartoons from any and all local or national newspapers, including college/university newspapers and alternative newspapers, from any country, are eligible for inclusion. See the [Comic Strip Committee report](http://docs.comics.org/wiki/Report_-_Comic_Strip_Committee) for more details.
+
+### New Error Tracker
+
+We have a Bugzilla-based submission-system for errors in our database. We want to integrate that into our Django setup (using the same login) by using a suitable Django package adapted to our needs. By that, we can  connect error submissions to the particular field in question, or the submitted error can appear directly as a comment in the issue in question. Further functionalities using a Django-based error tracker would need to be discussed.
+
+### Character Database
+
+Create a database of Characters, similar to the Creator records database. A report is in the discussing stage.
