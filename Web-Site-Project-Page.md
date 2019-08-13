@@ -21,7 +21,7 @@ We welcome assistance from programmers and non-programmers alike (yes, we have t
 
 Figuring out what all that stuff in GitHub actually is, and which parts we're really using:
 
-  - [Developer's Guide to the Code](https://github.com/GrandComicsDatabase/gcd-django/wiki/Developer's-Guide-to-the-Code)
+  - [[Developer's Guide to the Code]]
 
 How to set up a development environment:
 
