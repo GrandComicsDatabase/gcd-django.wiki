@@ -7,16 +7,22 @@ This page serves as an introduction to and tour of the GCD code base. It attempt
 
 Our code is hosted at github as [gcd-django](https://github.com/GrandComicsDatabase/gcd-django). The *master* branch is the currently deployed site. The *beta* branch, containing new features which haven't been extensively tested, is usually deployed on beta, if it's deployed at all. You can read more in our [guidelines for git branches and clones](Branch_Usage "wikilink").
 
-#### Django
+Django
+------
 
 If you do not know about django, please read at least the [overview](https://www.djangoproject.com/) for it. This should give you an idea about models, views and templates. With that one can understand the workflow of how a specific web-server URL request goes through the system and how the data can be accessed.
 
-We have four different so-called apps for our website:
+We have several different so-called apps for our website:
 
 -   **gcd** for display of our content, this is what a visitor will see
 -   **oi** for editing of our content, this is what an indexer will see
 -   **voting** for handling votes for the GCD
 -   **projects** for some database clean-up projects
+-   **my_comics** for tracking collections of users
+-   **indexer** for user handling
+-   **select** for selecting database objects during editing
+-   **stats** for handling states of the database
+-   **stddata** includes models for standard data such as countries, languages, currencies
 
 gcd-historical-archive
 ----------------------
