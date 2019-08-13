@@ -3,11 +3,15 @@
 Planning, discussion and review of technical work for the Grand Comics Database primarily takes place on the [gcd-tech](https://groups.google.com/forum/?fromgroups#!forum/gcd-tech) mailing list.
 
 ## Technical Details
-+ [[Technical Volunteer Requirements|Technical Volunteer Requirements]] (learn what's involved in doing tech work for the GCD!)  
-+ [[Web Site Project Page|Web Site Project Page]] 
-+ [[Developer's-Guide-to-the-Code]]
-+ [GCD Vagrant-based development environment](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install)
-
++ [[Technical Volunteer Requirements]] (learn what's involved in doing tech work for the GCD!)  
++ [[Web Site Project Page]] 
++ Software
+  + [[Developer's-Guide-to-the-Code]]
+  * [GCD Vagrant-based development environment](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install)
++ Database
+  + the django-models are the ground truth of the database schema
+  + [Old Schema Description](https://docs.comics.org/wiki/Current_Schema) (from Feb 2010, still the best description we have)
+  + [Old New Schema Description](https://docs.comics.org/wiki/New_Fun_Schema) (intended New Schema from 2010)
 ## Large Project List
 
 These are the really big things we'd like to work on in the next few years.  Some are already underway.  Others may not start for a year or more.
