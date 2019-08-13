@@ -100,29 +100,26 @@ See [pull requests on github](https://help.github.com/articles/about-pull-reques
     expression with the operand on the previous line. But when no such
     rule applies, use two extra spaces. Examples:
 
-Breaking with an "obvious" indentations scheme of lining up operands
-vertically:
+    Breaking with an "obvious" indentations scheme of lining up operands vertically:
 
-```
+    ```
     foo = (bar.some_numeric_thingy +
            some_other_number)
-```
+    ```
 
-Breaking when there is no obvious indentations scheme (so two spaces are
-used):
+    Breaking when there is no obvious indentations scheme (so two spaces are used):
 
-```
+    ```
     SomeClass.some_list_of_things[indexy_bit].big_long_method_call(
       some_long_variable_name)
-```
+    ```
 
-Note that it's often better to just break things up into multiple
-statements by using a few local varaibles in these situations:
+    Note that it's often better to just break things up into multiple statements by using a few local variables in these situations:
 
-```
+    ```
     thingy = SomeClass.some_list_of_things[indexy_bit]
     thingy.big_long_method_call(some_long_variable_name)
-```
+    ```
 
   - Do not use global variables. Ever.
     If for some reason you feel you must do this, you must get approval
