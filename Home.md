@@ -10,6 +10,7 @@ Planning, discussion and review of technical work for the Grand Comics Database 
   * [GCD Vagrant-based development environment](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install)
 + Database
   + the django-models are the ground truth of the database schema
+![ERD Schema ](https://docs.comics.org/images/archive/8/89/20200102132136%21GCDSchema_Graph.png)
   + [Old Schema Description](https://docs.comics.org/wiki/Current_Schema) (from Feb 2010, still the best description we have)
   + [Old New Schema Description](https://docs.comics.org/wiki/New_Fun_Schema) (intended New Schema from 2010)
 ## Large Project List
