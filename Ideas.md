@@ -6,7 +6,7 @@ We are currently using Elasticsearch and MySQL-database searches. General text s
 
 ### Improving and Extending the Database Structure
 
-Due to our long history and our start as a database more than we have data not always stored as it should be under modern practices. E.g. we recently added creator records to our data, which we need to connect and use when entering credits. We have an experimental branch with ideas and concepts to improve our data representation and code structure. This needs to be evaluated and connected with the view-part of our codebase.
+Due to our long history and our start as a database more than we have data not always stored as it should be under modern practices. E.g. we recently added creator records are now using them when entering credits. 
 
 ### REST API 
 
@@ -16,15 +16,13 @@ This will use [Django Rest Framework 2.x](http://django-rest-framework.org/) and
 
 The UI needs a revamp.  The my.comics.org project is already using [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we are investigating doing the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
 
-### Code Upgrade
-
-We are currently running Django 1.8 with Python 2.7. We need to update to Django 1.11 (at least) and Python 3.x.
-
 ### Comics Bibliography
 
 We want to create a comics bibliography module within the database to fulfill one of our stated goals: "The ability to record references to all books and articles about comics stories, strips, and panels, their creators, their publishers, or profiles or histories of comics features, characters, or publications." 
 
 The features and design of this module are under discussion by the [Comics Bibliography Committee](http://docs.comics.org/wiki/Committees#Comics_Bibliography_Committee), whose [draft report](https://docs.google.com/document/d/1FAv9LsCKLoRWUN31hQgTv0u7io6mVaw3wjrhO2_n4H4/edit?usp=sharing) may provide further details.
+
+A first stage is implemented to have corresponding about comics-sequences in publications.
 
 ### Comic Strips
 
@@ -34,7 +32,7 @@ Any and all strips and cartoons from any and all local or national newspapers, i
 
 ### New Error Tracker
 
-We have a Bugzilla-based submission-system for errors in our database. We want to integrate that into our Django setup (using the same login) by using a suitable Django package adapted to our needs. By that, we can  connect error submissions to the particular field in question, or the submitted error can appear directly as a comment in the issue in question. Further functionalities using a Django-based error tracker would need to be discussed.
+We have a Bugzilla-based submission-system for errors in our database. We want to integrate that into our Django setup (using the same login) by using a suitable Django package adapted to our needs. By that, we can connect error submissions to the particular field in question, or the submitted error can appear directly as a comment in the issue in question. Further functionalities using a Django-based error tracker would need to be discussed.
 
 ### Character Database
 
