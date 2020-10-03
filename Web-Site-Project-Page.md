@@ -55,10 +55,9 @@ See [pull requests on github](https://help.github.com/articles/about-pull-reques
 
 ### Standards For Python Code
 
-  - **Write Python 2.7 compatible code.**
+  - **Write Python 3 compatible code.**
 
-    This is our current production environment. Python 3 is not yet
-    supported.
+    Our current production environment is based on Python 3.6, but no compability issues are known up to Python 3.8.
 
 <!-- end list -->
 
