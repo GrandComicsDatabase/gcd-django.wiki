@@ -7,7 +7,7 @@ Before you dive in, you should understand a few things about how we work. While 
 
 If you're concerned over these rules and how they're enforced, but would still like to contribute, please let us know and we can answer your questions. Or just join the [gcd-tech](http://groups.google.com/group/gcd-tech/) list and watch how we work, and see if you think it suits you.
 
-Please note that many things are explained in more detail on the [Web Site Project Page](Web_Site_Project_Page "wikilink"). This is just an overview.
+Please note that many things are explained in more detail on the [[Web Site Project Page]]. This is just an overview.
 
 ### You're expected to work as part of the team
 
