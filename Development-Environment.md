@@ -7,7 +7,7 @@ There is no specific minimum hardware requirement or OS version level called out
   
 ## Development Options
 There are multiple ways that you can establish your local GCD development environment.  Refer to the specific instructions below:
-1. [Virtualenv](https://github.com/GrandComicsDatabase/gcd-django/wiki/Virtualenv-Development-Env) - These instructions were updated and validated in September, 2023.
+1. [[Virtualenv-Development-Env]] - These instructions were updated and validated in September, 2023.
 1. [Docker](https://github.com/GrandComicsDatabase/gcd-django-docker) - _These instructions should work and were last validated on ???_
 1. [Vagrant](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install) - _These instructions have not been maintained and it will require some effort to get this working again.  The recommendation is to use one of the other options.  However if you do get this to work please let everyone know on the [gcd-tech](https://groups.google.com/g/gcd-tech) and update the instructions._ 
 
