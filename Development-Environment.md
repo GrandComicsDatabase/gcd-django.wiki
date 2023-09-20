@@ -1,6 +1,10 @@
 **_Under Construction_**
 # Establishing a local Development Environment
+## Platform Support
+Development for the GCD is possible on Windows, Mac and Linux Operating Systems.
 
+There is no specific minimum hardware requirement or OS version level called out.  Most recent machines with a recent OS should suffice for development purposes.  If you have specific questions or have discovered a specific minimum platform requirements (HW or OS) please bring it up for discussion on the [gcd-tech](https://groups.google.com/g/gcd-tech) and then update these instructions is everyone is aligned.
+  
 ## Development Options
 There are multiple ways that you can establish your local GCD development environment.  Refer to the specific instructions below:
 1. [Virtualenv](https://github.com/GrandComicsDatabase/gcd-django/wiki/Virtualenv-Development-Env) - These instructions were updated and validated in September, 2023.
