@@ -1,4 +1,4 @@
-* [Home](https://github.com/GrandComicsDatabase/gcd-django/wiki)
+# [Home](https://github.com/GrandComicsDatabase/gcd-django/wiki)
 
 # Developing for the GCD
 * [Web Site Project Page](https://github.com/GrandComicsDatabase/gcd-django/wiki/Web-Site-Project-Page)
