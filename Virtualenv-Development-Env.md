@@ -1,10 +1,5 @@
 **_Under Construction_**  This is still a bit messy as I merge and edit the content...
 
-This is the implementation of the Grand Comics Database in Python
-using the [Django framework](https://djangoproject.com).
-
-For basic information, see the [README](README.md) file in the project's root directory.
-
 This documentation is always somewhat outdated, in particular in view of 
 version numbers. 
 
@@ -17,7 +12,7 @@ The specifics of setting up a development environment each OS is documented belo
 
 # System Pre-requisites
 ## Python
-To run you'll need Python.  We are currently using Python 3.8
+To run you'll need Python.  The project is currently using Python 3.8
 
 The 
 [Python.org](http://www.python.org/download) distribution is preferred. [See Note: 1]
@@ -54,6 +49,12 @@ Get it from http://pypi.python.org/pypi/setuptools#windows
 the appropriate .egg file and install it for you.
 Currently, the provided .exe installer does not support 64-bit versions of
 Python for Windows, due to a distutils installer compatibility issue
+
+## C/C++ Compiler
+### Windows
+Some of the python packages may require compilation and you may encounter the error message as shown below.  If this occurs then simply install the Visual Studio tools as indicated
+
+`error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/`
 
 ## Git and GitHub
 
@@ -278,6 +279,8 @@ accessed by a user called `gcdonline` with no password. If you set your
 database up differently, look for settings that start with `DATABASE`. Override
 them appropriately.
 
+
+
 ## 2. Creating your test database
 
 Create your database and set up whatever permissions you want.  Django
@@ -301,10 +304,23 @@ python manage.py migrate
 This will create the tables, populate them with some of the required initial data, 
 and update your schema if any updates beyond the initial state are required. 
 
-If you get system check errors for `models.E025`, add `models.E025` to the
-`SILENCED_SYSTEM_CHECKS` array in your `settings_local.py` to suppress the check:
+During this process you may see system check errors for `models.E025` and for `captcha` (see below).  You can suppress these checks by adding this line to your `settings_local.py`.
+
 ```
-SILENCED_SYSTEM_CHECKS = ['models.E025']
+SILENCED_SYSTEM_CHECKS = ['models.E025','captcha.recaptcha_test_key_error']
+```
+
+```
+ERRORS:
+?: (captcha.recaptcha_test_key_error) RECAPTCHA_PRIVATE_KEY or RECAPTCHA_PUBLIC_KEY is making use of the Google test keys and will not behave as expected in a production environment
+        HINT: Update settings.RECAPTCHA_PRIVATE_KEY and/or settings.RECAPTCHA_PUBLIC_KEY. Alternatively this check can be ignored by adding `SILENCED_SYSTEM_CHECKS = ['captcha.recaptcha_test_key_error']` to your settings file.
+oi.PreviewCreator: (models.E025) The property 'data_source' clashes with a related field accessor.
+oi.PreviewCreatorArtInfluence: (models.E025) The property 'data_source' clashes with a related field accessor.
+oi.PreviewCreatorDegree: (models.E025) The property 'data_source' clashes with a related field accessor.
+oi.PreviewCreatorMembership: (models.E025) The property 'data_source' clashes with a related field accessor.
+oi.PreviewCreatorNonComicWork: (models.E025) The property 'data_source' clashes with a related field accessor.
+oi.PreviewCreatorSchool: (models.E025) The property 'data_source' clashes with a related field accessor.
+oi.PreviewReceivedAward: (models.E025) The property 'data_source' clashes with a related field accessor.
 ```
 
 ## 4. Populating fixture data
@@ -368,6 +384,20 @@ python manage.py runserver
 ```
 
 and take a look at http://127.0.0.1:8000/
+
+If you see the following error:
+```
+Invalid HTTP_HOST header: '127.0.0.1:8000'. You may need to add '127.0.0.1' to ALLOWED_HOSTS.
+``` 
+then check your `local_settings.py` to ensure your `ALLOWED_HOSTS` array includes `127.0.0.1` like shown below
+```
+ALLOWED_HOSTS = [
+    '.comics.org',
+	'127.0.0.1',
+    '.comics.org.',  # Allow FQDN and subdomains.  Can be dropped in 1.7
+]
+```
+
 
 If you don't get any page at all, check http://www.djangoproject.com/ if it
 looks like Django isn't configured correctly, or
