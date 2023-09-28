@@ -54,7 +54,13 @@ Python for Windows, due to a distutils installer compatibility issue
 ### Windows
 Some of the python packages may require compilation and you may encounter the error message as shown below.  If this occurs then simply install the Visual Studio tools as indicated
 
+
 `error: Microsoft Visual C++ 14.0 or greater is required. Get it with "Microsoft C++ Build Tools": https://visualstudio.microsoft.com/visual-cpp-build-tools/`
+
+**Desktop development with C++** is the only package you will need
+
+![image](https://github.com/GrandComicsDatabase/gcd-django/assets/1832599/c0e4580e-85fc-4bc1-b38d-61d66baf3f7a)
+
 
 ## Git and GitHub
 
