@@ -7,7 +7,7 @@
 * [Branch Usage](https://github.com/GrandComicsDatabase/gcd-django/wiki/Branch_Usage)
 * [Development Environment](https://github.com/GrandComicsDatabase/gcd-django/wiki/Development-Environment)
   * [Virtualenv Development Env](https://github.com/GrandComicsDatabase/gcd-django/wiki/Virtualenv-Development-Env)
-  * [Docker](https://github.com/GrandComicsDatabase/gcd-django-docker)
-  * [Vagrant](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install)
+  * [Docker](https://github.com/GrandComicsDatabase/gcd-django-docker#readme)
+  * [Vagrant](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install#readme)
 # Planning
 * [Ideas](https://github.com/GrandComicsDatabase/gcd-django/wiki/Ideas)
