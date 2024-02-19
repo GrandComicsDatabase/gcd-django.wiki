@@ -9,7 +9,7 @@ Planning, discussion and review of technical work for the Grand Comics Database 
   + [[Developer's-Guide-to-the-Code]]
   * [[Development-Environment]]
 + Database
-  + the django-models are the ground truth of the database schema (Feb 2024)
+  + the django-models are the ground truth of the database schema, the following graph shows the core database objects (Feb 2024)
 ![ERD Schema](https://docs.comics.org/images/8/89/GCDSchema_Graph.png)
   + [Old Schema Description](https://docs.comics.org/wiki/Current_Schema) (from Feb 2010, still the best description we have)
   + [Old New Schema Description](https://docs.comics.org/wiki/New_Fun_Schema) (intended New Schema from 2010)
