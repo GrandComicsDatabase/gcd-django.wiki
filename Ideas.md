@@ -4,14 +4,6 @@ These are the really big high-level things we'd like to work on. Some are from a
 
 We are currently using Elasticsearch and MySQL-database searches. General text searches with Elasticsearch work fine. But we need easy to use and better search for field-specific data, i.e. we need to replace our [Advanced Search](https://www.comics.org/search/advanced/).
 
-### Improving and Extending the Database Structure
-
-Due to our long history and our start as a database more than we have data not always stored as it should be under modern practices. E.g. we recently added creator records are now using them when entering credits. 
-
-### REST API 
-
-This will use [Django Rest Framework 2.x](http://django-rest-framework.org/) and start out with a basic read-only API for accessing the same public data that is provided in the SQL dumps.
-
 ### UI Revamp
 
 The UI needs a revamp.  The my.comics.org project is already using [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we are investigating doing the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
@@ -33,7 +25,3 @@ Any and all strips and cartoons from any and all local or national newspapers, i
 ### New Error Tracker
 
 We have a Bugzilla-based submission-system for errors in our database. We want to integrate that into our Django setup (using the same login) by using a suitable Django package adapted to our needs. By that, we can connect error submissions to the particular field in question, or the submitted error can appear directly as a comment in the issue in question. Further functionalities using a Django-based error tracker would need to be discussed.
-
-### Character Database
-
-Create a database of Characters, similar to the Creator records database. A report is in the discussing stage.
