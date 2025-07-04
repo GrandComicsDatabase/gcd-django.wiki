@@ -1,6 +1,6 @@
 We have an initial version of an API on the site. While the API endpoints URLs are stable, the provided fields and data format should not be considered stable as this point. 
 
-Currently the API is accessible for anonymous users with some limits on the number of accesses per hour and as a logged in hours with some larger limits. This will likely change, e.g., the anonymous access will likely bye turned off at some point.
+Currently the API is accessible for anonymous users with some limits on the number of accesses per hour and as a logged in hours with some larger limits. This will likely change, e.g., the anonymous access will likely bye turned off at some point. Authentication is via BasicAuthentication and SessionAuthentication, see [Django REST framework](https://www.django-rest-framework.org/api-guide/authentication/).
 
 The access points are via /api/
 https://www.comics.org/api/
