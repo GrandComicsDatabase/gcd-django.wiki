@@ -5,6 +5,14 @@ Currently the API is accessible for anonymous users with some limits on the numb
 The access points are via /api/
 https://www.comics.org/api/
 
+### Schema Information
+
+[Redoc view](https://www.comics.org/api/schema/redoc/)
+
+[Swagger-UI views](https://www.comics.org/api/schema/swagger-ui/)
+
+[YAML Download](https://www.comics.org/api/schema/)
+
 ### Series 
 A list of all series can be accessed via
 https://www.comics.org/api/series/
