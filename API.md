@@ -50,11 +50,11 @@ The issue data contains main data of a series, including the stories with credit
 
 #### On Sale Weekly
 Issues on sale in a given ISO week can be retrieved via
-https://www.comics.org/api/issue/on_sale_weekly/<year>/week/<week>/
+`https://www.comics.org/api/issue/on_sale_weekly/<year>/week/<week>/`
 e.g.
 https://www.comics.org/api/issue/on_sale_weekly/2025/week/12/
 
-This returns a list of issues whose on-sale date falls within the specified ISO week (Monday–Sunday). The <year> and <week> parameters follow ISO 8601 week numbering.
+This returns a list of issues whose on-sale date falls within the specified ISO week (Monday–Sunday). The \<year\> and \<week\> parameters follow ISO 8601 week numbering.
 
 ### Future Work
 
