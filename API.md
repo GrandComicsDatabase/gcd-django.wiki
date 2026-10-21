@@ -5,6 +5,19 @@ Currently the API is accessible for anonymous users with some limits on the numb
 The access points are via /api/
 https://www.comics.org/api/
 
+An extended API-V2 is currently in development and being tested. 
+
+Rate limits apply. As of this writing they are, and they might change at any time, 
+
+Registered account.
+
+    25 requests per minute
+    2,000 requests per day
+
+Anonymous access is for only testing and might be disabled at some point.
+
+    30 requests per hour
+
 ### Schema Information
 
 [Redoc view](https://www.comics.org/api/schema/redoc/)
