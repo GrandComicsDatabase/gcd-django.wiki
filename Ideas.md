@@ -4,10 +4,6 @@ These are the really big high-level things we'd like to work on. Some are from a
 
 We are currently using Elasticsearch and MySQL-database searches. General text searches with Elasticsearch work fine. But we need easy to use and better search for field-specific data, i.e. we need to replace our [Advanced Search](https://www.comics.org/search/advanced/).
 
-### UI Revamp
-
-The UI needs a revamp.  The my.comics.org project is already using [Bootstrap](http://twitter.github.com/bootstrap/) for the UI, and we are investigating doing the same with the main site.  Other front-end technologies may be endorsed as well as we flesh out this project.
-
 ### Comics Bibliography
 
 We want to create a comics bibliography module within the database to fulfill one of our stated goals: "The ability to record references to all books and articles about comics stories, strips, and panels, their creators, their publishers, or profiles or histories of comics features, characters, or publications." 
