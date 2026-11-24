@@ -1,20 +1,46 @@
-**_Under Construction_**
-# Establishing a local Development Environment
-## Platform Support
-Development for the GCD is possible on Windows, Mac and Linux Operating Systems.
+## Choose a development environment
 
-There is no specific minimum hardware requirement or OS version level called out.  Most recent machines with a recent OS should suffice for development purposes.  If you have specific questions or have discovered a specific minimum platform requirements (HW or OS) please bring it up for discussion on the [gcd-tech](https://groups.google.com/g/gcd-tech) and then update these instructions is everyone is aligned.
-  
-## Development Options
-There are multiple ways that you can establish your local GCD development environment.  Refer to the specific instructions below:
-1. [[Virtualenv-Development-Env]] - These instructions were updated and validated in September, 2023.
-1. [Docker](https://github.com/GrandComicsDatabase/gcd-django-docker#readme) - _These instructions should work and were last validated on ???_
-1. [Vagrant](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install#readme) - _These instructions have not been maintained and it will require some effort to get this working again.  The recommendation is to use one of the other options.  However if you do get this to work please let everyone know on the [gcd-tech](https://groups.google.com/g/gcd-tech) and update the instructions._ 
+Start with [Docker Compose](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/CORE_SETUP.md#docker-default)
+for the quickest local setup. The main `gcd-django` repository contains the
+application, database configuration, and sample data setup. No separate
+Docker repository is needed.
 
+| Environment | Choose this when | Guide |
+| --- | --- | --- |
+| Docker Compose | You want the quickest local setup | [Docker quick start](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/CORE_SETUP.md#docker-default) |
+| Native macOS | You want to run Python and MySQL directly on your Mac without Docker | [macOS](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/NATIVE_MACOS.md) |
+| Native Ubuntu 24.04 LTS | You want a Docker-free Linux setup | [Ubuntu](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/NATIVE_UBUNTU.md) |
+| Windows with WSL2 | You want to develop in Ubuntu on Windows, with or without Docker | [WSL2](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/WSL2.md) |
+| VS Code Dev Container | You want VS Code to open and manage a local Docker environment | [Dev Container](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/DEV_CONTAINER.md) |
 
-## Limitations of the Local Development Environment
+Use `beta` for a new checkout unless a maintainer directs you to another
+branch. Follow the guide for the branch you are working on, and check its
+platform requirements and tested configurations. If you already run GCD
+locally, read the guide's isolation and backup instructions before running
+setup.
 
-The follow capabilities are either challenging to test in your local development environment or not possible due to data restrictions.  Testing for changes in these areas should be discussed on the [gcd-tech](https://groups.google.com/g/gcd-tech) group to be tested on the BETA site.
+Use WSL2 rather than installing directly on Windows.
 
-* Existing covers are not available via the data dump and can not be accessed in your local environment.  
-* Adding new users
+## Sample data, public dumps, and search
+
+Start with the sample catalog. It includes local test accounts, a dummy cover,
+and sample revision history for testing edits and approvals. Keep the
+development server local; the sample accounts are not for beta or production.
+
+The optional [public catalog dump](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/CORE_SETUP.md#full-gcd-catalog-dump)
+and [Elasticsearch setup](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/CORE_SETUP.md#optional-elasticsearch-search)
+use the standard Docker Compose setup, not the native or Dev Container quick
+start. Public dumps do not include uploaded cover images, and imported records
+generally lack the revision history needed for editing. Use the sample records
+to test editing. A full-catalog search rebuild can take several hours and
+requires a dump with valid catalog relationships.
+
+## Help
+
+Check [supported versions](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/SUPPORTED_VERSIONS.md)
+and [troubleshooting](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/TROUBLESHOOTING.md)
+first. When asking for help on [gcd-tech](https://groups.google.com/g/gcd-tech),
+include your setup method, operating system, branch, and the relevant error.
+Remove passwords, tokens, and other private information from logs. If your
+change needs real cover images or services you have not configured locally,
+ask there about testing on the beta site.

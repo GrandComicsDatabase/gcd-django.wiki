@@ -25,7 +25,10 @@ Figuring out what all that stuff in GitHub actually is, and which parts we're re
 
 How to set up a development environment:
 
-As of August 2019 the [GCD Vagrant-based development environment](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install) needs updating. For now, follow the [Getting Started](https://github.com/GrandComicsDatabase/gcd-django/tree/beta/docs) documentation in the repository.
+For local setup, start with
+[Development Environment](https://github.com/GrandComicsDatabase/gcd-django/wiki/Development-Environment).
+It links to the current Docker, native macOS, Ubuntu, WSL2 and local
+Dev Container guides maintained in the main repository.
 
 Please join the mailing list and email us if you would like to help
 out\!
@@ -57,7 +60,10 @@ See [pull requests on github](https://help.github.com/articles/about-pull-reques
 
   - **Write Python 3 compatible code.**
 
-    Our current production environment is based on Python 3.6, but no compability issues are known up to Python 3.8.
+    Follow the Python and dependency requirements in
+    [Supported versions](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/SUPPORTED_VERSIONS.md)
+    for the branch you are working on. Those are development requirements,
+    not a list of the versions deployed to production.
 
 <!-- end list -->
 

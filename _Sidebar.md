@@ -6,9 +6,9 @@
 * [Developer's Guide to the Code](https://github.com/GrandComicsDatabase/gcd-django/wiki/Developer's-Guide-to-the-Code)
 * [Branch Usage](https://github.com/GrandComicsDatabase/gcd-django/wiki/Branch_Usage)
 * [Development Environment](https://github.com/GrandComicsDatabase/gcd-django/wiki/Development-Environment)
-  * [Virtualenv Development Env](https://github.com/GrandComicsDatabase/gcd-django/wiki/Virtualenv-Development-Env)
-  * [Docker](https://github.com/GrandComicsDatabase/gcd-django-docker#readme)
-  * [Vagrant](https://github.com/GrandComicsDatabase/gcd-django-vagrant-install#readme)
+  * [Setup guides](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/CORE_SETUP.md)
+  * [Supported versions](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/SUPPORTED_VERSIONS.md)
+  * [Troubleshooting](https://github.com/GrandComicsDatabase/gcd-django/blob/beta/docs/development/TROUBLESHOOTING.md)
 * [REST API](https://github.com/GrandComicsDatabase/gcd-django/wiki/API)
 # Planning
 * [Ideas](https://github.com/GrandComicsDatabase/gcd-django/wiki/Ideas)
