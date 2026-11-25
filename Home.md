@@ -16,10 +16,4 @@ Full Schema:
 ![ERD Schema](https://docs.comics.org/images/0/0e/GCDFullSchema_graph.png)
   + [Old Schema Description](https://docs.comics.org/wiki/Current_Schema) (from Feb 2010, still the best description we have)
   + [Old New Schema Description](https://docs.comics.org/wiki/New_Fun_Schema) (intended New Schema from 2010)
-## Large Project List
 
-These are the really big things we'd like to work on in the next few years.  Some are already underway.  Others may not start for a year or more.
-
-### REST API with DRF
-
-We added a first version, which uses [Django Rest Framework 2.x](http://django-rest-framework.org/) and started out with a basic read-only API for accessing the displayed data, in particular issues and series.
