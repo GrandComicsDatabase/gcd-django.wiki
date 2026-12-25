@@ -15,13 +15,38 @@ Thank you for using the Grand Comics Database TM.  Below are some answers to fre
 
 5. Data use policies and technical questions:
 
-    Our data is available for anyone to use, even commercially, at no cost, providing the user links back and attributes the data to the GCD from any end use. The selection and arrangement of data is copyrighted jointly by those who did the original work and the GCD. The data can be used according to our Data License, at https://docs.comics.org/wiki/GCD_Board_Votes_-_2009#Data_License_and_proper_credit_in_derived_works .  Dumps of the database are available at http://www.comics.org/download/ , providing the raw information for use.  More information on using the data is at https://docs.comics.org/wiki/Data_Distribution and https://docs.comics.org/wiki/App_Guidelines.  If you currently do not have an account with us you will be asked to register first.  You may or may not become an actual member, at your choice.  You are not granted any trademark rights or licenses to the trademarks of the Grand Comics Database (GCD) or any party, including without limitation the Grand Comics Database™ name, GCD initials, or logo.
+    Our data is available for anyone to use, even commercially, at no cost, providing the user links back and attributes the data to the GCD from any end use. The selection and arrangement of data is copyrighted jointly by those who did the original work and the GCD. The data can be used according to our Data License, at https://docs.comics.org/wiki/GCD_Board_Votes_-_2009#Data_License_and_proper_credit_in_derived_works.  
+
+   Dumps of the database are available at http://www.comics.org/download/ , providing the raw information for use.  More information on using the data is at https://docs.comics.org/wiki/Data_Distribution and https://docs.comics.org/wiki/App_Guidelines.  If you currently do not have an account with us you will be asked to register first.  You may or may not become an actual member, at your choice.  You are not granted any trademark rights or licenses to the trademarks of the Grand Comics Database (GCD) or any party, including without limitation the Grand Comics Database™ name, GCD initials, or logo.
 
     However, we hold no rights over the Cover Scans and do not make them available beyond what is visible on the website. All cover images are copyrighted by their respective current copyright holders and we use them for identification only, under the Fair-Use doctrine.  Some people have been known to copy the images for their own use and we have no control over that.
 
-    Webscraping is also allowed, so long as the load on our servers is not excessive.  We have banned some users for excessive use as it reduces service to others.   Perhaps of interest, CBI came up with a solution that provides their mobile app users with GCD cover images without scraping the whole GCD site or relying on bulk image distribution. When a CBI user looks up a specific comic, the CBI app checks to see if the cover image is available locally, first on the user's device, and then on the app's back-end servers. If the image is not found there, the CBI app server will download the requested image from the GCD web site. CBI is simply archiving the downloads, preventing the app from downloading the same covers repeatedly.
+    Webscraping is not allowed, and we have taken technical measures to
+limit it as it causes excessive load on our servers. 
 
-1. We have an initial version of an API available, see the information at https://github.com/GrandComicsDatabase/gcd-django/wiki/API.  A Version 2 is currently in development.  To have technical exchange with other users, please join the tech e-mail list at https://groups.google.com/g/gcd-tech.
+    To have technical exchange with other users, please join the tech e-mail list at https://groups.google.com/g/gcd-tech.
+
+1. API access to the data   
+
+   We have an API available, all automated retrieval of our live data should be done via our v2 API, as documented at:
+https://github.com/GrandComicsDatabase/gcd-django/wiki/API. API version 2 is to be used, the initial version will be deprecated.  
+
+    Please make sure that you don't retry repeatedly if the rate limits
+are exceeded and you recieve a "429 Too Many Requests" response; you
+should honor the "Retry-After" header.
+
+1. Access to the covers  
+
+    Access to our cover images is not available in bulk. Issue records
+returned by the v2 API include signed cover URLs which allow automated
+retrieval of the images corresponding to that issue.
+
+    Your application should not make repeated requests for the same image or
+pass these URLs to end users; instead, it should store them either on
+the user's device (for mobile or self-hosted apps) or on your back-end
+servers, and only download them from the GCD servers if not available
+locally.
+
 
 2. Cloudfare messages when visiting our site:
 
